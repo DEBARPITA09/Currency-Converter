@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Currency Converter</h1>
+        <div class="currency-container">
+
+            <!--First Currency-->
+            <div class="c1">
+                <select id="currency-first">
+                <!--need to write the specific currency names correctly. bcz if not then js will fail to get the exact result. needed for the api that we use specific and correct currency names-->
+                <option value="AUD">AUD</option>
+                <option value="CAD">CAD</option>
+                <option value="EUR">EUR</option>
+                <option value="GBP">GBP</option>
+                <option value="INR">INR</option>
+                <option value="JPY">JPY</option>
+                <option value="USD" selected>USD</option> <!--USD is made the defualt-->
+            </select>
+            <!--input numerical values by user-->
+            <input type="number" id="worth-first" value="1" min="0"> 
+            </div>
+
+            <!--Second Currency-->
+            <div class="c2">
+                <select id="currency-second">
+                <option value="AUD">AUD</option>
+                <option value="CAD">CAD</option>
+                <option value="EUR">EUR</option>
+                <option value="GBP">GBP</option>
+                <option value="INR" selected>INR</option> <!--here INR is the default-->
+                <option value="JPY">JPY</option>
+                <option value="USD">USD</option>
+            </select>
+
+            <!--input numerical values by user-->
+            <input type="number" id="worth-second" disabled> <!--means user cant edit/write in this input field-->
+            </div>
+
+            <p class="exchange-rate" id="exchange-rate">
+                1 USD = 138.5802 JPY
+            </p>
+
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>

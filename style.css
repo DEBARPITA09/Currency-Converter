@@ -1,0 +1,57 @@
+body{
+    background-color: yellow;
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+    padding: 0; /* unnecessary scroll bar goes away*/
+}
+
+.container{
+    background-color: darkcyan;
+    color:aliceblue;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.container h1{
+    text-align: center;
+}
+
+.currency-container{
+    padding: 20px;
+    display: flex;
+    
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.c1,.c2{
+    display: flex;
+    justify-content: space-between;
+    padding: 5px;
+    margin: 5px;
+}
+
+.c1 input,.c2 input{
+    background-color: transparent;
+    border: none;
+    text-align: right;
+    color: aliceblue;
+    font-size: 25px;
+}
+
+.exchange-rate{
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/*want to remove the outline of the input field and the select field when its clicked*/
+select:focus,
+input:focus{
+    outline: none;
+}
+
